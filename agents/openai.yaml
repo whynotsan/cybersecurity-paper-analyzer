@@ -1,0 +1,7 @@
+interface:
+  display_name: "Cybersecurity Survey Quick Scan"
+  short_description: "Survey triage for cybersecurity papers"
+  default_prompt: "Use $cybersecurity-survey-quick-scan to quickly screen a cybersecurity survey paper and identify its taxonomy, highest-value sections, and research gaps in Chinese."
+
+policy:
+  allow_implicit_invocation: true
